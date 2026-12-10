@@ -1,0 +1,32 @@
+{
+  "name": "edge-intel-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency MCP Server for Claude, Cursor & AI Agents: Web-to-Markdown + Tech-Stack Inspector (CleanPage), Email Deliverability & MX/SPF/DMARC Validator (MailCheck), and RDAP WHOIS/IP/DNS Intel (NetIntel).",
+  "type": "module",
+  "bin": {
+    "edge-intel-mcp": "./src/cli.js"
+  },
+  "main": "./src/server.js",
+  "scripts": {
+    "start": "node ./src/cli.js",
+    "test": "node --test tests/mcp.test.js"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "claude",
+    "cursor",
+    "ai-agents",
+    "web-to-markdown",
+    "email-validation",
+    "whois",
+    "rdap",
+    "dns",
+    "rapidapi"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
