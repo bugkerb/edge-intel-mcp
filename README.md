@@ -69,6 +69,16 @@ Subscribe to one or all 3 hosted Cloudflare Edge APIs on RapidAPI (1 single `RAP
 
 ---
 
+## Python / LangChain / CrewAI Integration (Zero Dependencies)
+
+Use [`examples/edge_intel_client.py`](./examples/edge_intel_client.py) directly in Python scripts, RAG pipelines, LangChain, or CrewAI agents:
+
+```bash
+RAPIDAPI_KEY=your_key python3 examples/edge_intel_client.py
+```
+
+---
+
 ## Local Development & Tests
 
 ```bash
