@@ -3,6 +3,8 @@
 > **Zero-dependency MCP Server for Claude, Cursor, Windsurf & Antigravity**
 > Give any AI agent 8 fast edge intelligence tools in 10 seconds: **Web-to-Clean-Markdown**, **JSON-LD/OpenGraph**, **Tech-Stack & Contact Inspector**, **Email Deliverability & MX/SPF/DMARC Audit**, **Official RDAP WHOIS**, and **IP/DNS Lookup**.
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-bugkerb-edge-intel-mcp-729ee3a0/badge.svg)](https://www.tensorblock.co/mcp/servers/github-bugkerb-edge-intel-mcp-729ee3a0)
+
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-0-34d399)](#quick-install)
 [![Node >= 18](https://img.shields.io/badge/node-%3E%3D18-60a5fa)](#quick-install)
 [![License: MIT](https://img.shields.io/badge/license-MIT-a78bfa)](#license)
